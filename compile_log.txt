@@ -1,0 +1,22 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ---------------------< com.example:ShopSphere-API >---------------------
+[INFO] Building ShopSphere-API 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.5.0:clean (default-clean) @ ShopSphere-API ---
+[INFO] Deleting C:\Users\emir.sakiev\OneDrive - University of Central Asia\Desktop\java OOP\ShopSphere-API\target
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.178 s
+[INFO] Finished at: 2025-12-25T17:00:19+05:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-clean-plugin:3.5.0:clean (default-clean) on project ShopSphere-API: Failed to clean project: Failed to delete C:\Users\emir.sakiev\OneDrive - University of Central Asia\Desktop\java OOP\ShopSphere-API\target\classes\com\example\shopsphereapi\config -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
